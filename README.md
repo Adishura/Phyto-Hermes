@@ -96,7 +96,7 @@ HTML · CSS · JavaScript · Three.js · WebGL · GLB models · Cloudflare
 
 | File | Contents |
 |---|---|
-| `index.html` | The whole simulator: scenes, procedural flower, pollen grain and ovule, pollinators, fertilisation, UI and embedded compressed models |
+| `index.html` | The whole simulator: scenes, procedural flower, pollen grain and ovule, pollinators, fertilisation, UI, embedded compressed models, Three.js and fonts (works offline) |
 | `assets/banner.png` | README banner |
 | `assets/screenshots/` | One screenshot per stage (README gallery) |
 
@@ -105,7 +105,7 @@ HTML · CSS · JavaScript · Three.js · WebGL · GLB models · Cloudflare
 <details>
 <summary><b>Hosting</b></summary>
 
-Upload `index.html` to any static host: Cloudflare Workers/Pages, GitHub Pages or Netlify. No build step. Models are embedded; Three.js and IBM Plex Sans load from a CDN, so an internet connection is needed.
+Upload `index.html` to any static host: Cloudflare Workers/Pages, GitHub Pages or Netlify. No build step and no CDN: Three.js, IBM Plex Sans and all models are embedded, so it runs fully offline, even opened directly from storage on the classroom panel.
 
 </details>
 
@@ -130,7 +130,7 @@ Upload `index.html` to any static host: Cloudflare Workers/Pages, GitHub Pages o
 | Rain splash | [Splash Rain Animation / Drops](https://sketchfab.com/3d-models/splash-rain-animation-drops-915655a2afff4b56acce7da9f997176f) | tkkjee | CC BY 4.0 |
 | Pollen-tube tip | [Root Structure](https://sketchfab.com/3d-models/root-structure-c294d45510664ae790fba5767d03d9d2) | arloopa | CC BY 4.0 |
 | Zygote | [Zygote](https://sketchfab.com/3d-models/zygote-cdf81a00a7ef47419580cf5ff7c1c335) | SourLobster5747 | CC BY 4.0 |
-| Hummingbird | A realistic colorful humming bird | Not specified | Not specified |
+| Hummingbird | [A realistic colorful humming bird](https://sketchfab.com/3d-models/a-realistic-colorful-humming-bird-5a2bf797a667430a9052bc196f5d3b50) | See model page | As listed on Sketchfab |
 
 Models are optimised and recompressed (meshopt, WebP) and embedded in `index.html`; the raindrop and splash keep their geometry with a new water material; only the first bounce of the splash is used; only the root tip is used, recoloured, for the pollen tube; the hummingbird is simplified, with the wing flap and bill length driven in code. Used under [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/). The GPL-3.0 licence covers the code, not these models.
 
@@ -148,8 +148,8 @@ Floral nectary discs of *Citrus* and *Brassica*, petal-base nectaries of *Ranunc
 
 | Component | Licence |
 |---|---|
-| Three.js | MIT |
-| IBM Plex Sans | SIL OFL 1.1 |
+| Three.js 0.160 (embedded) | MIT |
+| IBM Plex Sans (embedded) | SIL OFL 1.1 |
 
 </details>
 

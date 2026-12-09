@@ -42,6 +42,17 @@
 - Petals flutter where wings or the bee touch them.
 - Nectary design references (*Citrus*, *Brassica*, *Ranunculus*, *Hibiscus*) in the © card.
 
+**Fixed**
+- Mode taps no longer ignored during camera moves.
+- Labels no longer show through the bottom dock.
+- Hummingbird fully in view at the nectar glands.
+
+**Added (release polish)**
+- Fully offline: Three.js and IBM Plex Sans embedded; opens with no internet.
+- Screen kept awake while the simulation is open.
+- © alone in the title bar; depth blur and full view moved to the bottom dock; depth blur off by default.
+- Hummingbird model linked in the credits.
+
 **Changed**
 - Each pollinator has its own space and no longer overlaps flower parts.
 - Camera turns to a side view at each gland; the two petals in front fade so the gland stays visible.
