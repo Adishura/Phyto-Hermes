@@ -1481,7 +1481,8 @@ let infoMin=false;
 function syncInfo(){ const tg=$('infoTog'), has=info.style.display==='block'; tg.style.display=has?'grid':'none'; info.classList.toggle('min',infoMin);
   tg.classList.toggle('open',has&&!infoMin); tg.title=infoMin?'Show info':'Hide info'; if(!infoMin) tg.classList.remove('new'); placeTog(); }
 function placeTog(){ const tg=$('infoTog'), r=document.querySelector('#dock .row'); if(!r) return; const b=r.getBoundingClientRect();
-  tg.style.top=(b.top+(b.height-38)/2)+'px'; tg.style.left=Math.min(innerWidth-50,b.right+10)+'px'; }
+  tg.style.top=(b.top+(b.height-38)/2)+'px'; tg.style.left=Math.min(innerWidth-50,b.right+10)+'px';
+  info.style.bottom=Math.round(innerHeight-b.top+12)+'px'; } // card sits centred just above the dock
 function showInfo(n,d,col){ info.querySelector('.n').textContent=n; info.querySelector('.d').textContent=d; info.style.setProperty('--acc',col||'#D0BCFF'); info.style.display='block'; if(infoMin) $('infoTog').classList.add('new'); syncInfo(); }
 function hideInfo(){ info.style.display='none'; syncInfo(); }
 $('infoTog').addEventListener('pointerdown',e=>{ e.preventDefault(); infoMin=!infoMin; syncInfo(); });
