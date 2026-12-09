@@ -1,3 +1,4 @@
+[README.md](https://github.com/user-attachments/files/36083813/README.md)
 <p align="center">
   <img src="assets/banner.png" alt="Phyto Hermes — Interactive Flower and Pollination Simulator" width="100%">
 </p>
@@ -38,14 +39,14 @@ Every flower part, the pollen grain and the ovule are modelled and textured proc
 | 01 · Pollen Grain | A macro pollen grain: echinate (spiny), reticulate wall with three germ pores | Simulate Pollination |
 | 02 · Flower Parts | Sepals, petals, stamens (anther and filament), pistil (stigma, style, ovary) and five nectar glands, with labels | Cutaway · Labels |
 | 03 · Dissection | Exploded view separating each whorl; cutaway halves the ovary to show ovules | Explode · Cutaway |
-| 04 · Anemophily (Wind) | Gusts sway the flower; pollen leaves the anthers and drifts along dotted paths to the stigma | Wind |
-| 05 · Hydrophily (Water) | Raindrops hit petals, splash and run off; a drop strikes an anther and carries pollen to the stigma | Water |
-| 06 · Entomophily (Bee) | A honey bee lands on an anther, sips nectar with its proboscis, carries pollen to a second anther and gland, then to the stigma | Bee |
-| 07 · Ornithophily (Bird) | A hummingbird hovers, feeds from two nectar glands, picks up pollen on its forehead and touches the stigma; its wings brush the petals | Bird |
+| 04 · Anemophily | Gusts sway the flower; pollen leaves the anthers and drifts along dotted paths to the stigma | Wind |
+| 05 · Ombrophily | Raindrops hit petals, splash and run off; a drop strikes an anther and carries pollen to the stigma | Rain |
+| 06 · Entomophily | A honey bee lands on an anther, sips nectar with its proboscis, carries pollen to a second anther and gland, then to the stigma | Bee |
+| 07 · Ornithophily | A hummingbird hovers, feeds from two nectar glands, picks up pollen on its forehead and touches the stigma; its wings brush the petals | Bird |
 | 08 · Pollen Tube | The grain germinates; the tube grows down the style and bends into the ovule through the micropyle | Fertilisation |
 | 09 · Double Fertilisation | The tube tip opens; two male gametes move with Brownian motion, one fuses with the egg (zygote), one with the polar nuclei (endosperm) | — |
 
-**Concepts:** Flower Morphology · Androecium · Gynoecium · Nectaries · Pollen Morphology · Anemophily · Hydrophily · Entomophily · Ornithophily · Pollen Transfer · Pollen Tube · Double Fertilisation · Zygote · Endosperm
+**Concepts:** Flower Morphology · Androecium · Gynoecium · Nectaries · Pollen Morphology · Anemophily · Ombrophily · Entomophily · Ornithophily · Pollen Transfer · Pollen Tube · Double Fertilisation · Zygote · Endosperm
 
 ---
 
@@ -59,7 +60,7 @@ Every flower part, the pollen grain and the ovule are modelled and textured proc
   </tr>
   <tr>
     <td align="center" width="33%"><img src="assets/screenshots/stage-04.webp" alt="Anemophily (Wind)" width="100%"><br><sub><b>04 · Anemophily (Wind)</b></sub></td>
-    <td align="center" width="33%"><img src="assets/screenshots/stage-05.webp" alt="Ombrophily (Rain)" width="100%"><br><sub><b>05 · Ombrophily (Rain)</b></sub></td>
+    <td align="center" width="33%"><img src="assets/screenshots/stage-05.webp" alt="Hydrophily (Water)" width="100%"><br><sub><b>05 · Ombrophily (Rain)</b></sub></td>
     <td align="center" width="33%"><img src="assets/screenshots/stage-06.webp" alt="Entomophily (Bee)" width="100%"><br><sub><b>06 · Entomophily (Bee)</b></sub></td>
   </tr>
   <tr>
@@ -116,10 +117,10 @@ Upload `index.html` to any static host: Cloudflare Workers/Pages, GitHub Pages o
 | Contributor | Role |
 |---|---|
 | Aditya Sai Prasad, M.Sc. Agri Entomology, ASRB NET | Concept and Science; flower model, pollen grain and ovule (AI-assisted development) |
-| Claude Opus 5.5 | Development |
+| Claude Opus 5.5 | Code Development & Engineering |
 | OpenAI Astra 6 | Image Generation |
-| Perplexity Sonar 2 | Scientific Reasoning |
-| Deepseek R1 | Scientific Validation |
+| DeepSeek R1 | Logical review, Contradiction detection |
+| Perplexity Sonar 2 | Scientific Literature retrieval |
 
 <details>
 <summary><b>3D models</b></summary>
@@ -149,7 +150,7 @@ Floral nectary discs of *Citrus* and *Brassica*, petal-base nectaries of *Ranunc
 
 | Component | Licence |
 |---|---|
-| Three.js 0.160 (embedded) | MIT |
+| Three.js 0.160 (embedded) | GPL-3.0 |
 | IBM Plex Sans (embedded) | SIL OFL 1.1 |
 
 </details>
