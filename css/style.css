@@ -45,7 +45,7 @@ header h1{font-size:17px;font-weight:600;letter-spacing:.3px}
 #load .bar i{display:block;height:100%;width:0;border-radius:4px;background:linear-gradient(90deg,#9A7BFF,#E8DEF8);box-shadow:0 0 12px #B69DF8;transition:width .35s ease}
 #load #lstage{margin-top:12px;font-size:11.5px;color:#8E86A6;letter-spacing:.4px;min-height:15px}
 header p{font-size:12px;color:var(--mu);margin-top:2px}
-#info{--acc:#D0BCFF;position:fixed;left:12px;bottom:150px;width:calc(100% - 24px);max-width:440px;background:#1A1720;border:1px solid #ffffff12;border-radius:24px;padding:22px 18px 16px;display:none;z-index:3;box-shadow:0 8px 24px #000a}
+#info{--acc:#D0BCFF;position:fixed;left:0;right:0;margin:0 auto;bottom:150px;width:calc(100% - 24px);max-width:460px;background:#1A1720;border:1px solid #ffffff12;border-radius:24px;padding:22px 18px 16px;display:none;z-index:3;box-shadow:0 8px 24px #000a}
 #info::before{content:'';position:absolute;left:18px;top:12px;width:28px;height:4px;border-radius:2px;background:var(--acc)}
 #info{transition:opacity .3s ease,transform .35s cubic-bezier(.2,.8,.2,1)}
 #info.min{opacity:0;transform:translateY(18px) scale(.98);pointer-events:none}
@@ -75,7 +75,7 @@ nav button{background:#17211C;color:var(--tx);border:1px solid var(--line);borde
 nav button.on{background:#2E7D32;border-color:#66BB6A}
 nav button.primary{background:#C98A1B;border-color:#F0B54A;color:#1A1205}
 nav button:disabled{opacity:.4}
-body.pp #info{bottom:108px}
+
 .lbl{font:600 11px 'IBM Plex Sans',system-ui,sans-serif;color:#fff;background:#0B1210d0;border:1px solid #3A4A42;border-radius:999px;padding:3px 9px;white-space:nowrap;pointer-events:none}
 .lbl b{color:var(--ac);margin-right:4px}
 #credit{display:none;margin-top:4px;font:500 9.5px/1.35 'IBM Plex Sans',system-ui,sans-serif;color:#B9C2BD;pointer-events:auto;max-width:72vw}
