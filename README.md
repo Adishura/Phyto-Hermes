@@ -59,7 +59,7 @@ Every flower part, the pollen grain and the ovule are modelled and textured proc
   </tr>
   <tr>
     <td align="center" width="33%"><img src="assets/screenshots/stage-04.webp" alt="Anemophily (Wind)" width="100%"><br><sub><b>04 · Anemophily (Wind)</b></sub></td>
-    <td align="center" width="33%"><img src="assets/screenshots/stage-05.webp" alt="Hydrophily (Water)" width="100%"><br><sub><b>05 · Hydrophily (Water)</b></sub></td>
+    <td align="center" width="33%"><img src="assets/screenshots/stage-05.webp" alt="Ombrophily (Rain)" width="100%"><br><sub><b>05 · Ombrophily (Rain)</b></sub></td>
     <td align="center" width="33%"><img src="assets/screenshots/stage-06.webp" alt="Entomophily (Bee)" width="100%"><br><sub><b>06 · Entomophily (Bee)</b></sub></td>
   </tr>
   <tr>
@@ -119,6 +119,7 @@ Upload `index.html` to any static host: Cloudflare Workers/Pages, GitHub Pages o
 | Claude Opus 5.5 | Development |
 | OpenAI Astra 6 | Image Generation |
 | Perplexity Sonar 2 | Scientific Reasoning |
+| Deepseek R1 | Scientific Validation |
 
 <details>
 <summary><b>3D models</b></summary>
